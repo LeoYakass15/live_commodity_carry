@@ -1,0 +1,44 @@
+               2010-2012 (paper period)  2013-2026 (out-of-sample)     Full
+Return (ann.)                     0.325                      0.020    0.070
+Vol (ann.)                        0.236                      0.308    0.299
+Sharpe                            1.377                      0.063    0.232
+t-stat                            2.319                      0.237    0.948
+Max drawdown                     -0.156                     -0.767   -0.767
+Skew                             -0.140                      0.272    0.187
+Months                           34.000                    167.000  200.000
+
+Trials: 12 | Sharpe the best trial would show by luck: 0.18 | Deflated Sharpe (full sample): 0.58
+
+Return per year by sector (gross):
+ Energy    0.0401
+Grains    0.0227
+Metals    0.0230
+dtype: float64
+
+Share of months long / short:
+     long  short
+CL  0.40   0.27
+CO  0.60   0.16
+NG  0.16   0.70
+HO  0.49   0.16
+HG  0.25   0.06
+GC  0.31   0.09
+SI  0.24   0.09
+C   0.15   0.54
+S   0.34   0.18
+W   0.06   0.76
+
+Correlations:
+                   Carry  Long-only basket  Momentum
+Carry              1.00              0.14      0.59
+Long-only basket   0.14              1.00     -0.06
+Momentum           0.59             -0.06      1.00
+
+                           Carry book  Long-only basket
+Event                                                 
+Oil crash (Jul14-Jan16)       -0.085            -0.444
+Covid (Feb-Apr 2020)          -0.100            -0.256
+Inflation 2021-2022            0.574             0.777
+Oil shock 2026 (Feb-Apr)       0.303             0.208
+
+1996-2009, 4 markets: Sharpe 0.82, t-stat 3.06

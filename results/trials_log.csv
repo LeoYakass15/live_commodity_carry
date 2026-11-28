@@ -1,0 +1,13 @@
+sizing,annualised_carry,carry_average_months,sharpe,t_stat
+equal,True,1,0.232,0.95
+equal,True,3,0.462,1.88
+equal,False,1,0.233,0.95
+equal,False,3,0.402,1.63
+inverse_vol,True,1,0.287,1.16
+inverse_vol,True,3,0.507,2.04
+inverse_vol,False,1,0.278,1.12
+inverse_vol,False,3,0.421,1.69
+rank,True,1,0.22,0.9
+rank,True,3,0.445,1.81
+rank,False,1,0.198,0.81
+rank,False,3,0.368,1.5
