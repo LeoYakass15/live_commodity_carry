@@ -6,7 +6,30 @@ steepest contango. Positions change once a month, after the last Friday. The new
 
 | Week ending | Week | Since launch | NAV (USD) | Comment |
 |---|---|---|---|---|
-| | | | | |
+| 4 Dec 2026 | +1.38% | +1.38% | 1,013,816 | Natural gas long pays, copper short costs |
+
+---
+
+## Week 1, ending Friday 4 December 2026
+
+**Market in two lines**: natural gas rises 2.7% on the first cold week of winter, Brent
+gains 0.9% and copper 1.0%. Wheat and corn fall after a quiet week on the grain markets.
+
+Prices: CT screens, "Yest Settle" column (close of Friday 4 December).
+
+| Commodity | Position | Contract | Weight | Price change | P&L (USD) |
+|---|---|---|---|---|---|
+| WTI crude oil | Long | Feb27 | +33% | +0.11% | +366 |
+| Brent crude oil | Long | Feb27 | +33% | +0.87% | +2,899 |
+| Natural gas | Long | Jan27 | +33% | +2.66% | +8,879 |
+| Copper | Short | Mar27 | -33% | +0.98% | -3,273 |
+| Corn | Short | Mar27 | -33% | -0.59% | +1,980 |
+| Wheat | Short | Mar27 | -33% | -1.10% | +3,666 |
+
+**Week: +1.38% (+13,816 USD), costs 0.070% (opening trades). Since launch: +1.38%.**
+
+**What worked, what did not**: five of six positions make money. The winter premium on
+natural gas, the biggest risk of the month, pays this week. Copper is the only loser.
 
 ---
 

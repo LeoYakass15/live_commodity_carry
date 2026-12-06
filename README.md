@@ -169,10 +169,10 @@ rebalance I add a short letter to investors.
 
 | Since launch (30 Nov 2026) | |
 |---|---|
-| Weeks | 0 |
-| Cumulative P&L | - |
-| NAV (start 1,000,000 USD) | - |
-| Worst week | - |
+| Weeks | 1 |
+| Cumulative P&L | +1.38% |
+| NAV (start 1,000,000 USD) | 1,013,816 |
+| Worst week | +1.38% (4 Dec) |
 
 **First positions** (Monday 30 November 2026, from the CT screens of Friday 27 November):
 long natural gas, Brent and WTI; short copper, corn and wheat. Details in [LIVE.md](LIVE.md).
